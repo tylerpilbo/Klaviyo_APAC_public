@@ -2735,5 +2735,131 @@
     ],
     "inventory_quantity": 36,
     "inventory_policy": 1
+  },
+  {
+    "id": "mdc_syd",
+    "title": "Mother's Day Classic - Sydney",
+    "link": "https://www.mothersdayclassic.com.au/event/mothers-day-classic-sydney/home",
+    "description": "Sunday 10 May 2026 at The Domain \u2013 Royal Botanic Garden Sydney. The Domain Sydney is a 34 hectare, heritage listed area of open space located only 5mins from the heart of the Sydney CBD. The course will take participants past attractions including the Art Gallery of New South Wales, Andrew Boyd Charlton pool and Mrs Macquarie's Chai r. Downlo...",
+    "price": 45,
+    "image_link": "https://d351iax1d5y0po.cloudfront.net/a225bcd1343fed38e7456f9affa587e4.png",
+    "categories": [
+      "MDC Event Locations 2026",
+      "mdc-event-location",
+      "mdc",
+      "2026",
+      "event-location",
+      "NSW"
+    ],
+    "event_city": "Sydney",
+    "venue": "The Domain \u2013 Royal Botanic Garden Sydney",
+    "state": "NSW",
+    "event_date": "2026-05-10",
+    "entry_types_summary": "5km Run ($45), 10km Run ($45)"
+  },
+  {
+    "id": "mdc_mel",
+    "title": "Mother's Day Classic - Melbourne",
+    "link": "https://www.mothersdayclassic.com.au/event/mothers-day-classic-melbourne/home",
+    "description": "Sunday 10 May 2026 at Alexandra Gardens, The Tan.",
+    "price": 45,
+    "image_link": "https://d351iax1d5y0po.cloudfront.net/7345f686eb2453f11769b9cca5ac4854.jpg",
+    "categories": [
+      "MDC Event Locations 2026",
+      "mdc-event-location",
+      "mdc",
+      "2026",
+      "event-location",
+      "VIC"
+    ],
+    "event_city": "Melbourne",
+    "venue": "Alexandra Gardens, The Tan",
+    "state": "VIC",
+    "event_date": "2026-05-10",
+    "entry_types_summary": "8km Walk ($45), 4km Walk ($45), 21.1km Walk ($45), 12km Walk ($45)"
+  },
+  {
+    "id": "mdc_bne",
+    "title": "Mother's Day Classic - Brisbane",
+    "link": "https://www.mothersdayclassic.com.au/event/mothers-day-classic-brisbane/home",
+    "description": "Sunday 10 May 2026 at Riverside Green.",
+    "price": 45,
+    "image_link": "https://d351iax1d5y0po.cloudfront.net/d6c60909f522fe5e002e2dea5978b766.png",
+    "categories": [
+      "MDC Event Locations 2026",
+      "mdc-event-location",
+      "mdc",
+      "2026",
+      "event-location",
+      "QLD"
+    ],
+    "event_city": "Brisbane",
+    "venue": "Riverside Green",
+    "state": "QLD",
+    "event_date": "2026-05-10",
+    "entry_types_summary": "4km Walk ($45), 8km Walk ($45)"
+  },
+  {
+    "id": "mdc_per",
+    "title": "Mother's Day Classic - Perth",
+    "link": "https://www.mothersdayclassic.com.au/event/mothers-day-classic-perth/home",
+    "description": "Sunday 10 May 2026 at Charles Paterson Park. The course begins at our new 2026 venue, Charles Paterson Park. Participants will head west along the foreshore, with the 5km and 10km turnaround points located at different distances. After reaching their turnaround point, participants will return and cross the Boorloo Bridge, c...",
+    "price": 45,
+    "image_link": "https://d351iax1d5y0po.cloudfront.net/0bd08d14cb854603cb6a9756ef290d92.png",
+    "categories": [
+      "MDC Event Locations 2026",
+      "mdc-event-location",
+      "mdc",
+      "2026",
+      "event-location",
+      "WA"
+    ],
+    "event_city": "Perth",
+    "venue": "Charles Paterson Park",
+    "state": "WA",
+    "event_date": "2026-05-10",
+    "entry_types_summary": "5km Walk ($45), 10km Walk ($45)"
+  },
+  {
+    "id": "mdc_adl",
+    "title": "Mother's Day Classic - Adelaide",
+    "link": "https://www.mothersdayclassic.com.au/event/mothers-day-classic-adelaide/home",
+    "description": "Sunday 10 May 2026 at Pinky Flat.",
+    "price": 45,
+    "image_link": "https://d351iax1d5y0po.cloudfront.net/034006152556d1cfa4f982254b0bf135.png",
+    "categories": [
+      "MDC Event Locations 2026",
+      "mdc-event-location",
+      "mdc",
+      "2026",
+      "event-location",
+      "SA"
+    ],
+    "event_city": "Adelaide",
+    "venue": "Pinky Flat",
+    "state": "SA",
+    "event_date": "2026-05-10",
+    "entry_types_summary": "4km Walk ($45), 7km Walk ($45)"
+  },
+  {
+    "id": "mdc_cbr",
+    "title": "Mother's Day Classic - Canberra",
+    "link": "https://www.mothersdayclassic.com.au/event/mothers-day-classic-canberra/home",
+    "description": "Sunday 10 May 2026 at Lennox Gardens.",
+    "price": 45,
+    "image_link": "https://d351iax1d5y0po.cloudfront.net/21e24c12412fb3b42154ef12ac8b1d73.png",
+    "categories": [
+      "MDC Event Locations 2026",
+      "mdc-event-location",
+      "mdc",
+      "2026",
+      "event-location",
+      "ACT"
+    ],
+    "event_city": "Canberra",
+    "venue": "Lennox Gardens",
+    "state": "ACT",
+    "event_date": "2026-05-10",
+    "entry_types_summary": "5km Walk ($45), 10km Walk ($45)"
   }
 ]
