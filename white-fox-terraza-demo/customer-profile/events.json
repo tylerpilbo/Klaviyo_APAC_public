@@ -1,0 +1,330 @@
+{
+  "description": "Ordered Create Event payloads for Guy on Terraza. POST each to /api/events/ chronologically. Uses APACDemoProductCatalogue IDs.",
+  "profile_email": "guy.lenoel@klaviyo.com",
+  "events": [
+    {
+      "data": {
+        "type": "event",
+        "attributes": {
+          "time": "2026-08-18T03:12:00+10:00",
+          "properties": {
+            "Browser": "Chrome",
+            "OS": "macOS",
+            "Page": "https://demo.whitefox.terraza/collections/lounge"
+          },
+          "metric": {
+            "data": {
+              "type": "metric",
+              "attributes": {
+                "name": "Active on Site"
+              }
+            }
+          },
+          "profile": {
+            "data": {
+              "type": "profile",
+              "attributes": {
+                "email": "guy.lenoel@klaviyo.com"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "type": "event",
+        "attributes": {
+          "time": "2026-08-19T11:05:00+10:00",
+          "value": 140.0,
+          "properties": {
+            "ProductID": "DRESS01",
+            "SKU": "DRESS01",
+            "ProductName": "Floral Print Linen Sundress",
+            "Price": 140.0,
+            "Currency": "AUD",
+            "Categories": ["Apparel", "Women's Fashion", "Dresses"],
+            "ImageURL": "https://raw.githubusercontent.com/tylerpilbo/klaviyo-artefacts/refs/heads/main/linen_dress.png",
+            "URL": "https://demo.whitefox.terraza/products/floral-print-linen-sundress",
+            "Brand": "White Fox"
+          },
+          "metric": {
+            "data": {
+              "type": "metric",
+              "attributes": {
+                "name": "Viewed Product"
+              }
+            }
+          },
+          "profile": {
+            "data": {
+              "type": "profile",
+              "attributes": {
+                "email": "guy.lenoel@klaviyo.com"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "type": "event",
+        "attributes": {
+          "time": "2026-08-19T11:18:00+10:00",
+          "value": 55.0,
+          "properties": {
+            "ProductID": "KNITTOP01",
+            "SKU": "KNITTOP01",
+            "ProductName": "Vinh Knit Fitted Vest Top",
+            "Price": 55.0,
+            "Currency": "AUD",
+            "Categories": ["Apparel", "Women's Fashion", "Tops"],
+            "ImageURL": "https://raw.githubusercontent.com/tylerpilbo/klaviyo-artefacts/refs/heads/main/Knit_Top.png",
+            "URL": "https://demo.whitefox.terraza/products/vinh-knit-fitted-vest-top",
+            "Brand": "White Fox"
+          },
+          "metric": {
+            "data": {
+              "type": "metric",
+              "attributes": {
+                "name": "Viewed Product"
+              }
+            }
+          },
+          "profile": {
+            "data": {
+              "type": "profile",
+              "attributes": {
+                "email": "guy.lenoel@klaviyo.com"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "type": "event",
+        "attributes": {
+          "time": "2026-08-20T09:42:00+10:00",
+          "value": 89.0,
+          "properties": {
+            "ProductID": "HOODIE05",
+            "SKU": "HOODIE05",
+            "ProductName": "Unisex Classic Pullover Hoodie",
+            "Price": 89.0,
+            "Currency": "AUD",
+            "Categories": ["Apparel", "Unisex", "Hoodies & Sweatshirts"],
+            "ImageURL": "https://raw.githubusercontent.com/tylerpilbo/klaviyo-artefacts/refs/heads/main/Hooded_Sweatshirt.png",
+            "URL": "https://demo.whitefox.terraza/products/unisex-classic-pullover-hoodie",
+            "Brand": "White Fox"
+          },
+          "metric": {
+            "data": {
+              "type": "metric",
+              "attributes": {
+                "name": "Viewed Product"
+              }
+            }
+          },
+          "profile": {
+            "data": {
+              "type": "profile",
+              "attributes": {
+                "email": "guy.lenoel@klaviyo.com"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "type": "event",
+        "attributes": {
+          "time": "2026-08-20T09:55:00+10:00",
+          "value": 89.0,
+          "properties": {
+            "$value": 89.0,
+            "AddedItemProductName": "Unisex Classic Pullover Hoodie",
+            "AddedItemProductID": "HOODIE05",
+            "AddedItemSKU": "HOODIE05",
+            "AddedItemPrice": 89.0,
+            "AddedItemQuantity": 1,
+            "AddedItemImageURL": "https://raw.githubusercontent.com/tylerpilbo/klaviyo-artefacts/refs/heads/main/Hooded_Sweatshirt.png",
+            "AddedItemURL": "https://demo.whitefox.terraza/products/unisex-classic-pullover-hoodie",
+            "AddedItemCategories": ["Apparel", "Unisex", "Hoodies & Sweatshirts"],
+            "ItemNames": ["Unisex Classic Pullover Hoodie"],
+            "CheckoutURL": "https://demo.whitefox.terraza/cart",
+            "Items": [
+              {
+                "ProductID": "HOODIE05",
+                "SKU": "HOODIE05",
+                "ProductName": "Unisex Classic Pullover Hoodie",
+                "Quantity": 1,
+                "ItemPrice": 89.0,
+                "RowTotal": 89.0,
+                "ProductURL": "https://demo.whitefox.terraza/products/unisex-classic-pullover-hoodie",
+                "ImageURL": "https://raw.githubusercontent.com/tylerpilbo/klaviyo-artefacts/refs/heads/main/Hooded_Sweatshirt.png",
+                "ProductCategories": ["Apparel", "Unisex", "Hoodies & Sweatshirts"]
+              }
+            ]
+          },
+          "metric": {
+            "data": {
+              "type": "metric",
+              "attributes": {
+                "name": "Added to Cart"
+              }
+            }
+          },
+          "profile": {
+            "data": {
+              "type": "profile",
+              "attributes": {
+                "email": "guy.lenoel@klaviyo.com"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "type": "event",
+        "attributes": {
+          "time": "2026-08-21T14:08:00+10:00",
+          "value": 89.0,
+          "unique_id": "terraza-wf-order-guy-001",
+          "properties": {
+            "$value": 89.0,
+            "$value_currency": "AUD",
+            "OrderId": "WF-TERRAZA-1001",
+            "ItemNames": ["Unisex Classic Pullover Hoodie"],
+            "Items": [
+              {
+                "ProductID": "HOODIE05",
+                "SKU": "HOODIE05",
+                "ProductName": "Unisex Classic Pullover Hoodie",
+                "Quantity": 1,
+                "ItemPrice": 89.0,
+                "RowTotal": 89.0,
+                "ProductURL": "https://demo.whitefox.terraza/products/unisex-classic-pullover-hoodie",
+                "ImageURL": "https://raw.githubusercontent.com/tylerpilbo/klaviyo-artefacts/refs/heads/main/Hooded_Sweatshirt.png",
+                "ProductCategories": ["Apparel", "Unisex", "Hoodies & Sweatshirts"]
+              }
+            ],
+            "BillingAddress": {
+              "FirstName": "Guy",
+              "LastName": "Le Noel",
+              "City": "Sydney",
+              "Region": "NSW",
+              "CountryCode": "AU",
+              "Zip": "2000"
+            },
+            "ShippingAddress": {
+              "FirstName": "Guy",
+              "LastName": "Le Noel",
+              "City": "Sydney",
+              "Region": "NSW",
+              "CountryCode": "AU",
+              "Zip": "2000"
+            }
+          },
+          "metric": {
+            "data": {
+              "type": "metric",
+              "attributes": {
+                "name": "Placed Order"
+              }
+            }
+          },
+          "profile": {
+            "data": {
+              "type": "profile",
+              "attributes": {
+                "email": "guy.lenoel@klaviyo.com",
+                "first_name": "Guy",
+                "last_name": "Le Noel"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "type": "event",
+        "attributes": {
+          "time": "2026-08-21T14:08:01+10:00",
+          "value": 89.0,
+          "unique_id": "terraza-wf-order-guy-001-line-1",
+          "properties": {
+            "$value": 89.0,
+            "OrderId": "WF-TERRAZA-1001",
+            "ProductID": "HOODIE05",
+            "SKU": "HOODIE05",
+            "ProductName": "Unisex Classic Pullover Hoodie",
+            "Quantity": 1,
+            "ProductURL": "https://demo.whitefox.terraza/products/unisex-classic-pullover-hoodie",
+            "ImageURL": "https://raw.githubusercontent.com/tylerpilbo/klaviyo-artefacts/refs/heads/main/Hooded_Sweatshirt.png",
+            "ProductCategories": ["Apparel", "Unisex", "Hoodies & Sweatshirts"]
+          },
+          "metric": {
+            "data": {
+              "type": "metric",
+              "attributes": {
+                "name": "Ordered Product"
+              }
+            }
+          },
+          "profile": {
+            "data": {
+              "type": "profile",
+              "attributes": {
+                "email": "guy.lenoel@klaviyo.com"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "type": "event",
+        "attributes": {
+          "time": "2026-08-24T16:30:00+10:00",
+          "value": 89.0,
+          "properties": {
+            "ProductID": "MIDAXI01",
+            "SKU": "MIDAXI01",
+            "ProductName": "Ling Belted Boat Neck Fit & Flare Midaxi Dress",
+            "Price": 89.0,
+            "Currency": "AUD",
+            "Categories": ["Apparel", "Women's Fashion", "Dresses"],
+            "ImageURL": "https://raw.githubusercontent.com/tylerpilbo/klaviyo-artefacts/refs/heads/main/Midaxi_Dress.png",
+            "URL": "https://demo.whitefox.terraza/products/ling-belted-midaxi-dress",
+            "Brand": "White Fox"
+          },
+          "metric": {
+            "data": {
+              "type": "metric",
+              "attributes": {
+                "name": "Viewed Product"
+              }
+            }
+          },
+          "profile": {
+            "data": {
+              "type": "profile",
+              "attributes": {
+                "email": "guy.lenoel@klaviyo.com"
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

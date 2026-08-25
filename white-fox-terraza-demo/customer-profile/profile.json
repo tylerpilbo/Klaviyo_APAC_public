@@ -1,0 +1,29 @@
+{
+  "data": {
+    "type": "profile",
+    "attributes": {
+      "email": "guy.lenoel@klaviyo.com",
+      "external_id": "terraza-wf-guy-001",
+      "first_name": "Guy",
+      "last_name": "Le Noel",
+      "organization": "Klaviyo",
+      "locale": "en-AU",
+      "location": {
+        "city": "Sydney",
+        "region": "New South Wales",
+        "country": "Australia",
+        "zip": "2000",
+        "timezone": "Australia/Sydney"
+      },
+      "properties": {
+        "demo_account": "Terraza",
+        "demo_brand": "White Fox",
+        "loyalty_tier": "CLUB",
+        "preferred_categories": ["Lounge", "Dresses", "Tops"],
+        "Shopify Tags": ["demo", "white-fox", "club-member"],
+        "Accepts Marketing": true,
+        "alternate_email": "guylenoelapac@gmail.com"
+      }
+    }
+  }
+}

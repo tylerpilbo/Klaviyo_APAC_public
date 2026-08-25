@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>White Fox — Welcome New Customer (Terraza preview)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --pink: #FEF2F4;
+      --accent: #F69CC2;
+      --ink: #000000;
+      --muted: #959595;
+      --surface: #FFFFFF;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: linear-gradient(180deg, #1a1a1a 0%, #333 40%, #1a1a1a 100%);
+      font-family: Montserrat, Arial, sans-serif;
+      color: var(--ink);
+      padding: 32px 16px 64px;
+    }
+    .frame-label {
+      color: #fff;
+      text-align: center;
+      font-size: 12px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+      opacity: 0.7;
+    }
+    .email {
+      width: 100%;
+      max-width: 600px;
+      margin: 0 auto;
+      background: var(--pink);
+      box-shadow: 0 24px 80px rgba(0,0,0,0.45);
+    }
+    .email img { display: block; width: 100%; height: auto; border: 0; }
+    .nav {
+      background: #fff;
+      text-align: center;
+      padding: 14px 8px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+    }
+    .nav a { color: #000; text-decoration: none; margin: 0 4px; }
+    .club {
+      background: var(--pink);
+      text-align: center;
+      padding: 20px 16px 8px;
+    }
+    .club h1 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 800;
+    }
+    .club .club-word { color: var(--accent); }
+    .cta {
+      display: inline-block;
+      margin: 16px 0 20px;
+      background: #000;
+      color: #fff !important;
+      text-decoration: none;
+      padding: 12px 28px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+    }
+    .code-block {
+      background: #fff;
+      text-align: center;
+      padding: 12px 16px 4px;
+    }
+    .code-block .code {
+      font-family: "Courier New", Courier, monospace;
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      margin: 0;
+    }
+    .code-block .hint {
+      color: var(--muted);
+      font-size: 12px;
+      margin: 8px 0 12px;
+    }
+    .picks-label {
+      text-align: center;
+      letter-spacing: 0.25em;
+      font-weight: 800;
+      font-size: 13px;
+      padding: 18px 8px 8px;
+      background: var(--pink);
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      padding: 8px 12px 20px;
+      background: var(--pink);
+    }
+    .products figure { margin: 0; }
+    .products img {
+      width: 100%;
+      aspect-ratio: 1;
+      object-fit: cover;
+      background: #fff;
+    }
+    .products figcaption {
+      text-align: center;
+      font-size: 9px;
+      letter-spacing: 0.08em;
+      font-weight: 700;
+      padding: 6px 2px 0;
+      text-transform: uppercase;
+    }
+    .utils, .pay, .social {
+      display: grid;
+      gap: 4px;
+      background: #fff;
+      padding: 8px 12px;
+    }
+    .utils { grid-template-columns: repeat(3, 1fr); }
+    .pay { grid-template-columns: repeat(3, 1fr); }
+    .social { grid-template-columns: repeat(4, 1fr); padding-bottom: 16px; }
+    .footer {
+      background: #fff;
+      color: var(--muted);
+      font-family: Arial, sans-serif;
+      font-size: 11px;
+      line-height: 1.6;
+      text-align: center;
+      padding: 24px 20px 32px;
+    }
+    @media (max-width: 480px) {
+      .products { grid-template-columns: repeat(2, 1fr); }
+      .nav { font-size: 9px; letter-spacing: 0.08em; }
+    }
+  </style>
+</head>
+<body>
+  <p class="frame-label">Terraza demo · White Fox welcome EDM recreation</p>
+  <div class="email" role="article" aria-label="White Fox welcome email preview">
+    <a href="#"><img src="../assets/logo-header.png" alt="White Fox" /></a>
+    <nav class="nav">
+      <a href="#">NEW</a>·
+      <a href="#">WINTER</a>·
+      <a href="#">LOUNGE</a>·
+      <a href="#">DRESSES</a>·
+      <a href="#">TOPS</a>·
+      <a href="#">PANTS</a>
+    </nav>
+    <img src="../assets/shipping-banner.png" alt="Free Express AU Shipping For Orders Over $99AUD" />
+    <div class="club">
+      <h1>Guy, You're a <span class="club-word">CLUB</span> member</h1>
+      <a class="cta" href="#">SHOP NOW</a>
+    </div>
+    <img src="../assets/hero-welcome.jpg" alt="Welcome to the world of White Fox" />
+    <img src="../assets/discount-15.jpg" alt="Discount offer" />
+    <div class="code-block">
+      <p class="code">WELCOME20</p>
+      <p class="hint">Enter at checkout · spend $60+ · Terraza demo code</p>
+    </div>
+    <img src="../assets/code-strip.jpg" alt="Promo code strip" />
+    <div class="picks-label">PICKS FOR YOU</div>
+    <div class="products">
+      <figure>
+        <img src="https://raw.githubusercontent.com/tylerpilbo/klaviyo-artefacts/refs/heads/main/Hooded_Sweatshirt.png" alt="Hoodie" />
+        <figcaption>Unisex Classic Pullover Hoodie</figcaption>
+      </figure>
+      <figure>
+        <img src="https://raw.githubusercontent.com/tylerpilbo/klaviyo-artefacts/refs/heads/main/linen_dress.png" alt="Dress" />
+        <figcaption>Floral Print Linen Sundress</figcaption>
+      </figure>
+      <figure>
+        <img src="https://raw.githubusercontent.com/tylerpilbo/klaviyo-artefacts/refs/heads/main/Knit_Top.png" alt="Knit top" />
+        <figcaption>Vinh Knit Fitted Vest Top</figcaption>
+      </figure>
+      <figure>
+        <img src="https://raw.githubusercontent.com/tylerpilbo/klaviyo-artefacts/refs/heads/main/Midaxi_Dress.png" alt="Midaxi" />
+        <figcaption>Ling Belted Midaxi Dress</figcaption>
+      </figure>
+      <figure>
+        <img src="https://raw.githubusercontent.com/tylerpilbo/klaviyo-artefacts/refs/heads/main/skinny_jeans.jpeg" alt="Jeans" />
+        <figcaption>High-Waisted Skinny Jeans</figcaption>
+      </figure>
+      <figure>
+        <img src="https://raw.githubusercontent.com/tylerpilbo/klaviyo-artefacts/refs/heads/main/mens_classic_tee.png" alt="Tee" />
+        <figcaption>Classic Cotton Tee</figcaption>
+      </figure>
+    </div>
+    <img src="../assets/loyalty-login.png" alt="Login to Earn Points" />
+    <div class="utils">
+      <img src="../assets/download-app.png" alt="Download App" />
+      <img src="../assets/refer-bestie.png" alt="Refer Your Bestie" />
+      <img src="../assets/contact-us.png" alt="Contact Us" />
+    </div>
+    <div class="pay">
+      <img src="../assets/paypal.png" alt="PayPal" />
+      <img src="../assets/afterpay.png" alt="Afterpay" />
+      <img src="../assets/zip.png" alt="Zip Pay" />
+    </div>
+    <div class="social">
+      <img src="../assets/ig.png" alt="Instagram" />
+      <img src="../assets/tiktok.png" alt="TikTok" />
+      <img src="../assets/facebook.png" alt="Facebook" />
+      <img src="../assets/pinterest.png" alt="Pinterest" />
+    </div>
+    <div class="footer">
+      No longer want to receive these emails? Unsubscribe<br />
+      View our privacy policy here.<br />
+      White Fox Boutique (Demo) · Terraza APAC · Sydney, NSW<br />
+      *Enter your unique code at checkout to receive 20% off when you spend $60 or more. Demo offer for internal Terraza use only.
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,163 @@
+{
+  "brand": "White Fox Boutique",
+  "source_campaign": "AU_WELCOMENEWCUSTOMER_EDM1_SEP24",
+  "content_width_px": 600,
+  "colors": {
+    "canvas_pink": "#FEF2F4",
+    "accent_pink": "#F8B9CA",
+    "accent_pink_strong": "#F69CC2",
+    "ink": "#000000",
+    "surface": "#FFFFFF",
+    "muted": "#959595"
+  },
+  "fonts": {
+    "primary": "'Montserrat', Arial, sans-serif",
+    "display_mono": "'Courier New', Courier, monospace"
+  },
+  "assets": [
+    {
+      "id": "logo-header",
+      "role": "Header logo bar",
+      "local": "assets/logo-header.png",
+      "source_url": "https://image.mail.whitefoxboutique.com/lib/fe241173716405797c1c79/m/1/c1a88f02-bed6-43ba-942a-3972be6ef04e.png",
+      "alt": "White Fox"
+    },
+    {
+      "id": "shipping-banner",
+      "role": "Free express shipping strip",
+      "local": "assets/shipping-banner.png",
+      "source_url": "https://image.mail.whitefoxboutique.com/lib/fe241173716405797c1c79/m/1/b9952552-8e2d-41ab-861e-a450380a7238.png",
+      "alt": "Free Express AU Shipping For Orders Over $99AUD"
+    },
+    {
+      "id": "hero-welcome",
+      "role": "Primary hero",
+      "local": "assets/hero-welcome.jpg",
+      "source_url": "https://image.mail.whitefoxboutique.com/lib/fe241173716405797c1c79/m/1/abddccfd-cbe2-47b1-86da-bf05bfe2c0fa.jpg",
+      "alt": "Welcome to the world of White Fox"
+    },
+    {
+      "id": "discount-15",
+      "role": "Offer creative",
+      "local": "assets/discount-15.jpg",
+      "source_url": "https://image.mail.whitefoxboutique.com/lib/fe241173716405797c1c79/m/1/6750c214-f717-4b37-b101-a45bf437ac12.jpg",
+      "alt": "15 percent off"
+    },
+    {
+      "id": "code-strip",
+      "role": "Coupon code strip",
+      "local": "assets/code-strip.jpg",
+      "source_url": "https://image.mail.whitefoxboutique.com/lib/fe241173716405797c1c79/m/1/93802d19-cbec-41ee-869b-8992b4f25457.jpg",
+      "alt": "Promo code"
+    },
+    {
+      "id": "loyalty-login",
+      "role": "Loyalty club CTA",
+      "local": "assets/loyalty-login.png",
+      "source_url": "https://image.mail.whitefoxboutique.com/lib/fe241173716405797c1c79/m/1/97a91314-ce54-488e-950e-ad67be7c461a.png",
+      "alt": "Login to Earn Points"
+    },
+    {
+      "id": "download-app",
+      "role": "Utility",
+      "local": "assets/download-app.png",
+      "source_url": "https://image.mail.whitefoxboutique.com/lib/fe241173716405797c1c79/m/1/4295d9a0-a8ad-4057-b42f-1c4315f37981.png",
+      "alt": "Download App"
+    },
+    {
+      "id": "refer-bestie",
+      "role": "Utility",
+      "local": "assets/refer-bestie.png",
+      "source_url": "https://image.mail.whitefoxboutique.com/lib/fe241173716405797c1c79/m/1/5e29e156-2cdd-4c0c-8ab3-ffdf97e42ed5.png",
+      "alt": "Refer Your Bestie"
+    },
+    {
+      "id": "contact-us",
+      "role": "Utility",
+      "local": "assets/contact-us.png",
+      "source_url": "https://image.mail.whitefoxboutique.com/lib/fe241173716405797c1c79/m/1/d6de3189-5c85-4f3d-afe9-70b330466f8b.png",
+      "alt": "Contact Us"
+    },
+    {
+      "id": "paypal",
+      "role": "Payment",
+      "local": "assets/paypal.png",
+      "source_url": "https://image.mail.whitefoxboutique.com/lib/fe241173716405797c1c79/m/1/90fc5021-7dd9-4ce6-9b33-9dce96faaa4d.png",
+      "alt": "PayPal"
+    },
+    {
+      "id": "afterpay",
+      "role": "Payment",
+      "local": "assets/afterpay.png",
+      "source_url": "https://image.mail.whitefoxboutique.com/lib/fe241173716405797c1c79/m/1/ec18684a-b155-43e1-9bcc-fbec033d6b01.png",
+      "alt": "Afterpay"
+    },
+    {
+      "id": "zip",
+      "role": "Payment",
+      "local": "assets/zip.png",
+      "source_url": "https://image.mail.whitefoxboutique.com/lib/fe241173716405797c1c79/m/1/56e3a281-ceaa-421d-97f2-f80500580a39.png",
+      "alt": "Zip Pay"
+    },
+    {
+      "id": "instagram",
+      "role": "Social",
+      "local": "assets/ig.png",
+      "source_url": "https://image.mail.whitefoxboutique.com/lib/fe241173716405797c1c79/m/1/4ed4155a-b275-420a-93ee-4148e5245894.png",
+      "alt": "Instagram"
+    },
+    {
+      "id": "tiktok",
+      "role": "Social",
+      "local": "assets/tiktok.png",
+      "source_url": "https://image.mail.whitefoxboutique.com/lib/fe241173716405797c1c79/m/1/76450171-fe77-4520-8f6b-b31dbef0d79f.png",
+      "alt": "TikTok"
+    },
+    {
+      "id": "facebook",
+      "role": "Social",
+      "local": "assets/facebook.png",
+      "source_url": "https://image.mail.whitefoxboutique.com/lib/fe241173716405797c1c79/m/1/d00255d2-1d27-44c6-830b-012d144f2cdd.png",
+      "alt": "Facebook"
+    },
+    {
+      "id": "pinterest",
+      "role": "Social",
+      "local": "assets/pinterest.png",
+      "source_url": "https://image.mail.whitefoxboutique.com/lib/fe241173716405797c1c79/m/1/67081d11-2a90-45b4-b10a-1d9290339a16.png",
+      "alt": "Pinterest"
+    }
+  ],
+  "product_placeholders": [
+    {
+      "ProductID": "HOODIE05",
+      "ProductName": "Unisex Classic Pullover Hoodie",
+      "ImageURL": "https://raw.githubusercontent.com/tylerpilbo/klaviyo-artefacts/refs/heads/main/Hooded_Sweatshirt.png"
+    },
+    {
+      "ProductID": "DRESS01",
+      "ProductName": "Floral Print Linen Sundress",
+      "ImageURL": "https://raw.githubusercontent.com/tylerpilbo/klaviyo-artefacts/refs/heads/main/linen_dress.png"
+    },
+    {
+      "ProductID": "KNITTOP01",
+      "ProductName": "Vinh Knit Fitted Vest Top",
+      "ImageURL": "https://raw.githubusercontent.com/tylerpilbo/klaviyo-artefacts/refs/heads/main/Knit_Top.png"
+    },
+    {
+      "ProductID": "MIDAXI01",
+      "ProductName": "Ling Belted Boat Neck Fit & Flare Midaxi Dress",
+      "ImageURL": "https://raw.githubusercontent.com/tylerpilbo/klaviyo-artefacts/refs/heads/main/Midaxi_Dress.png"
+    },
+    {
+      "ProductID": "JEANS003",
+      "ProductName": "Women's High-Waisted Skinny Jeans",
+      "ImageURL": "https://raw.githubusercontent.com/tylerpilbo/klaviyo-artefacts/refs/heads/main/skinny_jeans.jpeg"
+    },
+    {
+      "ProductID": "TSHIRT001",
+      "ProductName": "Men's Classic Cotton Tee",
+      "ImageURL": "https://raw.githubusercontent.com/tylerpilbo/klaviyo-artefacts/refs/heads/main/mens_classic_tee.png"
+    }
+  ]
+}
