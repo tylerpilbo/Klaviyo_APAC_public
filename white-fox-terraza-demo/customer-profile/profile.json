@@ -2,17 +2,18 @@
   "data": {
     "type": "profile",
     "attributes": {
-      "email": "guy.lenoel@klaviyo.com",
-      "external_id": "terraza-wf-guy-001",
-      "first_name": "Guy",
-      "last_name": "Le Noel",
-      "organization": "Klaviyo",
+      "email": "blanche.canine@klaviyo-demo.com",
+      "external_id": "terraza-wf-blanche-001",
+      "first_name": "Blanche",
+      "last_name": "Canine",
+      "organization": "White Fox Demo",
       "locale": "en-AU",
       "location": {
-        "city": "Sydney",
+        "address1": "61 Dunning Avenue",
+        "city": "Rosebery",
         "region": "New South Wales",
         "country": "Australia",
-        "zip": "2000",
+        "zip": "2018",
         "timezone": "Australia/Sydney"
       },
       "properties": {
@@ -20,9 +21,9 @@
         "demo_brand": "White Fox",
         "loyalty_tier": "CLUB",
         "preferred_categories": ["Lounge", "Dresses", "Tops"],
-        "Shopify Tags": ["demo", "white-fox", "club-member"],
+        "Shopify Tags": ["demo", "white-fox", "club-member", "blanche-canine"],
         "Accepts Marketing": true,
-        "alternate_email": "guylenoelapac@gmail.com"
+        "$source": "Shopify"
       }
     }
   }

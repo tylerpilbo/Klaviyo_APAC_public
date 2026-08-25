@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Load Guy's profile + events into Terraza.
+# Load Blanche Canine's profile + Shopify-shaped events into Terraza.
 # Usage:
 #   export KLAVIYO_PRIVATE_API_KEY=pk_xxx
 #   export KLAVIYO_REVISION=2025-10-15   # optional

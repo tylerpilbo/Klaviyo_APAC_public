@@ -1,16 +1,29 @@
 {
-  "description": "Ordered Create Event payloads for Guy on Terraza. POST each to /api/events/ chronologically. Uses APACDemoProductCatalogue IDs.",
-  "profile_email": "guy.lenoel@klaviyo.com",
+  "description": "Shopify-shaped Create Event payloads for Blanche Canine on Terraza. Metric names and top-level properties follow Klaviyo's Shopify data reference. NOTE: Events created via the Events API are attributed to the API service (not the Shopify integration icon). Property names still match Shopify sync conventions so flows/segments behave the same when pointed at these metrics.",
+  "profile_email": "blanche.canine@klaviyo-demo.com",
+  "shopify_metric_names": [
+    "Active on Site",
+    "Viewed Product",
+    "Added to Cart",
+    "Checkout Started",
+    "Placed Order",
+    "Ordered Product",
+    "Fulfilled Order"
+  ],
   "events": [
     {
       "data": {
         "type": "event",
         "attributes": {
           "time": "2026-08-18T03:12:00+10:00",
+          "unique_id": "terraza-wf-blanche-aos-001",
           "properties": {
             "Browser": "Chrome",
-            "OS": "macOS",
-            "Page": "https://demo.whitefox.terraza/collections/lounge"
+            "OS": "Mac",
+            "Page": "https://demo.whitefox.terraza/collections/lounge",
+            "First_page_path": "/collections/lounge",
+            "Identity_source": "Shopify",
+            "Kx_present": false
           },
           "metric": {
             "data": {
@@ -24,7 +37,9 @@
             "data": {
               "type": "profile",
               "attributes": {
-                "email": "guy.lenoel@klaviyo.com"
+                "email": "blanche.canine@klaviyo-demo.com",
+                "first_name": "Blanche",
+                "last_name": "Canine"
               }
             }
           }
@@ -37,16 +52,17 @@
         "attributes": {
           "time": "2026-08-19T11:05:00+10:00",
           "value": 140.0,
+          "value_currency": "AUD",
+          "unique_id": "terraza-wf-blanche-vp-dress01",
           "properties": {
+            "Product Name": "Floral Print Linen Sundress",
             "ProductID": "DRESS01",
-            "SKU": "DRESS01",
-            "ProductName": "Floral Print Linen Sundress",
-            "Price": 140.0,
-            "Currency": "AUD",
-            "Categories": ["Apparel", "Women's Fashion", "Dresses"],
             "ImageURL": "https://raw.githubusercontent.com/tylerpilbo/klaviyo-artefacts/refs/heads/main/linen_dress.png",
             "URL": "https://demo.whitefox.terraza/products/floral-print-linen-sundress",
-            "Brand": "White Fox"
+            "Brand": "White Fox",
+            "Categories": ["Apparel", "Women's Fashion", "Dresses"],
+            "Price": 140.0,
+            "CompareAtPrice": 140.0
           },
           "metric": {
             "data": {
@@ -60,7 +76,7 @@
             "data": {
               "type": "profile",
               "attributes": {
-                "email": "guy.lenoel@klaviyo.com"
+                "email": "blanche.canine@klaviyo-demo.com"
               }
             }
           }
@@ -73,16 +89,17 @@
         "attributes": {
           "time": "2026-08-19T11:18:00+10:00",
           "value": 55.0,
+          "value_currency": "AUD",
+          "unique_id": "terraza-wf-blanche-vp-knittop01",
           "properties": {
+            "Product Name": "Vinh Knit Fitted Vest Top",
             "ProductID": "KNITTOP01",
-            "SKU": "KNITTOP01",
-            "ProductName": "Vinh Knit Fitted Vest Top",
-            "Price": 55.0,
-            "Currency": "AUD",
-            "Categories": ["Apparel", "Women's Fashion", "Tops"],
             "ImageURL": "https://raw.githubusercontent.com/tylerpilbo/klaviyo-artefacts/refs/heads/main/Knit_Top.png",
             "URL": "https://demo.whitefox.terraza/products/vinh-knit-fitted-vest-top",
-            "Brand": "White Fox"
+            "Brand": "White Fox",
+            "Categories": ["Apparel", "Women's Fashion", "Tops"],
+            "Price": 55.0,
+            "CompareAtPrice": 55.0
           },
           "metric": {
             "data": {
@@ -96,7 +113,7 @@
             "data": {
               "type": "profile",
               "attributes": {
-                "email": "guy.lenoel@klaviyo.com"
+                "email": "blanche.canine@klaviyo-demo.com"
               }
             }
           }
@@ -109,16 +126,17 @@
         "attributes": {
           "time": "2026-08-20T09:42:00+10:00",
           "value": 89.0,
+          "value_currency": "AUD",
+          "unique_id": "terraza-wf-blanche-vp-hoodie05",
           "properties": {
+            "Product Name": "Unisex Classic Pullover Hoodie",
             "ProductID": "HOODIE05",
-            "SKU": "HOODIE05",
-            "ProductName": "Unisex Classic Pullover Hoodie",
-            "Price": 89.0,
-            "Currency": "AUD",
-            "Categories": ["Apparel", "Unisex", "Hoodies & Sweatshirts"],
             "ImageURL": "https://raw.githubusercontent.com/tylerpilbo/klaviyo-artefacts/refs/heads/main/Hooded_Sweatshirt.png",
             "URL": "https://demo.whitefox.terraza/products/unisex-classic-pullover-hoodie",
-            "Brand": "White Fox"
+            "Brand": "White Fox",
+            "Categories": ["Apparel", "Unisex", "Hoodies & Sweatshirts", "Lounge"],
+            "Price": 89.0,
+            "CompareAtPrice": 89.0
           },
           "metric": {
             "data": {
@@ -132,7 +150,7 @@
             "data": {
               "type": "profile",
               "attributes": {
-                "email": "guy.lenoel@klaviyo.com"
+                "email": "blanche.canine@klaviyo-demo.com"
               }
             }
           }
@@ -145,31 +163,25 @@
         "attributes": {
           "time": "2026-08-20T09:55:00+10:00",
           "value": 89.0,
+          "value_currency": "AUD",
+          "unique_id": "terraza-wf-blanche-atc-hoodie05",
           "properties": {
-            "$value": 89.0,
-            "AddedItemProductName": "Unisex Classic Pullover Hoodie",
-            "AddedItemProductID": "HOODIE05",
-            "AddedItemSKU": "HOODIE05",
-            "AddedItemPrice": 89.0,
-            "AddedItemQuantity": 1,
-            "AddedItemImageURL": "https://raw.githubusercontent.com/tylerpilbo/klaviyo-artefacts/refs/heads/main/Hooded_Sweatshirt.png",
-            "AddedItemURL": "https://demo.whitefox.terraza/products/unisex-classic-pullover-hoodie",
-            "AddedItemCategories": ["Apparel", "Unisex", "Hoodies & Sweatshirts"],
-            "ItemNames": ["Unisex Classic Pullover Hoodie"],
-            "CheckoutURL": "https://demo.whitefox.terraza/cart",
-            "Items": [
-              {
-                "ProductID": "HOODIE05",
-                "SKU": "HOODIE05",
-                "ProductName": "Unisex Classic Pullover Hoodie",
-                "Quantity": 1,
-                "ItemPrice": 89.0,
-                "RowTotal": 89.0,
-                "ProductURL": "https://demo.whitefox.terraza/products/unisex-classic-pullover-hoodie",
-                "ImageURL": "https://raw.githubusercontent.com/tylerpilbo/klaviyo-artefacts/refs/heads/main/Hooded_Sweatshirt.png",
-                "ProductCategories": ["Apparel", "Unisex", "Hoodies & Sweatshirts"]
-              }
-            ]
+            "Product Name": "Unisex Classic Pullover Hoodie",
+            "ProductID": "HOODIE05",
+            "VariantID": "HOODIE05-DEFAULT",
+            "Variant Name": "Unisex Classic Pullover Hoodie / Default",
+            "Variant SKU": "HOODIE05",
+            "Categories": ["Apparel", "Unisex", "Hoodies & Sweatshirts", "Lounge"],
+            "ImageURL": "https://raw.githubusercontent.com/tylerpilbo/klaviyo-artefacts/refs/heads/main/Hooded_Sweatshirt.png",
+            "URL": "https://demo.whitefox.terraza/products/unisex-classic-pullover-hoodie",
+            "Brand": "White Fox",
+            "Price": 89.0,
+            "CompareAtPrice": 89.0,
+            "$currency": "AUD",
+            "Product Type": "Hoodie",
+            "Quantity": 1,
+            "Browser": "Chrome",
+            "OS": "Mac"
           },
           "metric": {
             "data": {
@@ -183,7 +195,68 @@
             "data": {
               "type": "profile",
               "attributes": {
-                "email": "guy.lenoel@klaviyo.com"
+                "email": "blanche.canine@klaviyo-demo.com"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "type": "event",
+        "attributes": {
+          "time": "2026-08-20T10:10:00+10:00",
+          "value": 89.0,
+          "value_currency": "AUD",
+          "unique_id": "terraza-wf-blanche-cs-1001",
+          "properties": {
+            "Items": ["Unisex Classic Pullover Hoodie"],
+            "Collections": ["Apparel", "Unisex", "Hoodies & Sweatshirts", "Lounge"],
+            "Item Count": 1,
+            "Discount Codes": [],
+            "Total Discounts": 0.0,
+            "Customer Locale": "en-AU",
+            "Source Name": "web",
+            "CheckoutURL": "https://demo.whitefox.terraza/checkouts/cn/terraza-wf-blanche-1001",
+            "$extra": {
+              "line_items": [
+                {
+                  "product": {
+                    "id": "HOODIE05",
+                    "title": "Unisex Classic Pullover Hoodie",
+                    "vendor": "White Fox",
+                    "handle": "unisex-classic-pullover-hoodie",
+                    "images": [
+                      {
+                        "src": "https://raw.githubusercontent.com/tylerpilbo/klaviyo-artefacts/refs/heads/main/Hooded_Sweatshirt.png"
+                      }
+                    ]
+                  },
+                  "quantity": 1,
+                  "line_price": 89.0,
+                  "sku": "HOODIE05",
+                  "variant_id": "HOODIE05-DEFAULT",
+                  "title": "Unisex Classic Pullover Hoodie / Default"
+                }
+              ]
+            }
+          },
+          "metric": {
+            "data": {
+              "type": "metric",
+              "attributes": {
+                "name": "Checkout Started"
+              }
+            }
+          },
+          "profile": {
+            "data": {
+              "type": "profile",
+              "attributes": {
+                "email": "blanche.canine@klaviyo-demo.com",
+                "first_name": "Blanche",
+                "last_name": "Canine"
               }
             }
           }
@@ -196,40 +269,41 @@
         "attributes": {
           "time": "2026-08-21T14:08:00+10:00",
           "value": 89.0,
-          "unique_id": "terraza-wf-order-guy-001",
+          "value_currency": "AUD",
+          "unique_id": "terraza-wf-blanche-po-1001",
           "properties": {
-            "$value": 89.0,
-            "$value_currency": "AUD",
-            "OrderId": "WF-TERRAZA-1001",
-            "ItemNames": ["Unisex Classic Pullover Hoodie"],
-            "Items": [
-              {
-                "ProductID": "HOODIE05",
-                "SKU": "HOODIE05",
-                "ProductName": "Unisex Classic Pullover Hoodie",
-                "Quantity": 1,
-                "ItemPrice": 89.0,
-                "RowTotal": 89.0,
-                "ProductURL": "https://demo.whitefox.terraza/products/unisex-classic-pullover-hoodie",
-                "ImageURL": "https://raw.githubusercontent.com/tylerpilbo/klaviyo-artefacts/refs/heads/main/Hooded_Sweatshirt.png",
-                "ProductCategories": ["Apparel", "Unisex", "Hoodies & Sweatshirts"]
-              }
-            ],
-            "BillingAddress": {
-              "FirstName": "Guy",
-              "LastName": "Le Noel",
-              "City": "Sydney",
-              "Region": "NSW",
-              "CountryCode": "AU",
-              "Zip": "2000"
-            },
-            "ShippingAddress": {
-              "FirstName": "Guy",
-              "LastName": "Le Noel",
-              "City": "Sydney",
-              "Region": "NSW",
-              "CountryCode": "AU",
-              "Zip": "2000"
+            "Items": ["Unisex Classic Pullover Hoodie"],
+            "Collections": ["Apparel", "Unisex", "Hoodies & Sweatshirts", "Lounge"],
+            "Item Count": 1,
+            "Discount Codes": [],
+            "Total Discounts": 0.0,
+            "Customer Locale": "en-AU",
+            "Source Name": "web",
+            "OptedInToSmsOrderUpdates": false,
+            "tags": ["demo", "white-fox"],
+            "$extra": {
+              "order_id": "WF-TERRAZA-1001",
+              "presentment_currency": "AUD",
+              "line_items": [
+                {
+                  "product": {
+                    "id": "HOODIE05",
+                    "title": "Unisex Classic Pullover Hoodie",
+                    "vendor": "White Fox",
+                    "handle": "unisex-classic-pullover-hoodie",
+                    "images": [
+                      {
+                        "src": "https://raw.githubusercontent.com/tylerpilbo/klaviyo-artefacts/refs/heads/main/Hooded_Sweatshirt.png"
+                      }
+                    ]
+                  },
+                  "quantity": 1,
+                  "line_price": 89.0,
+                  "sku": "HOODIE05",
+                  "variant_id": "HOODIE05-DEFAULT",
+                  "title": "Unisex Classic Pullover Hoodie / Default"
+                }
+              ]
             }
           },
           "metric": {
@@ -244,9 +318,16 @@
             "data": {
               "type": "profile",
               "attributes": {
-                "email": "guy.lenoel@klaviyo.com",
-                "first_name": "Guy",
-                "last_name": "Le Noel"
+                "email": "blanche.canine@klaviyo-demo.com",
+                "first_name": "Blanche",
+                "last_name": "Canine",
+                "location": {
+                  "address1": "61 Dunning Avenue",
+                  "city": "Rosebery",
+                  "region": "New South Wales",
+                  "country": "Australia",
+                  "zip": "2018"
+                }
               }
             }
           }
@@ -259,17 +340,28 @@
         "attributes": {
           "time": "2026-08-21T14:08:01+10:00",
           "value": 89.0,
-          "unique_id": "terraza-wf-order-guy-001-line-1",
+          "value_currency": "AUD",
+          "unique_id": "terraza-wf-blanche-op-1001-hoodie05",
           "properties": {
-            "$value": 89.0,
-            "OrderId": "WF-TERRAZA-1001",
-            "ProductID": "HOODIE05",
+            "Name": "Unisex Classic Pullover Hoodie",
+            "Variant Name": "Unisex Classic Pullover Hoodie / Default",
             "SKU": "HOODIE05",
-            "ProductName": "Unisex Classic Pullover Hoodie",
+            "ProductID": "HOODIE05",
             "Quantity": 1,
-            "ProductURL": "https://demo.whitefox.terraza/products/unisex-classic-pullover-hoodie",
+            "Collections": ["Apparel", "Unisex", "Hoodies & Sweatshirts", "Lounge"],
+            "Tags": ["demo", "white-fox"],
+            "Variant ID": "HOODIE05-DEFAULT",
+            "Customer Locale": "en-AU",
             "ImageURL": "https://raw.githubusercontent.com/tylerpilbo/klaviyo-artefacts/refs/heads/main/Hooded_Sweatshirt.png",
-            "ProductCategories": ["Apparel", "Unisex", "Hoodies & Sweatshirts"]
+            "$extra": {
+              "order_id": "WF-TERRAZA-1001",
+              "product": {
+                "id": "HOODIE05",
+                "title": "Unisex Classic Pullover Hoodie",
+                "vendor": "White Fox",
+                "handle": "unisex-classic-pullover-hoodie"
+              }
+            }
           },
           "metric": {
             "data": {
@@ -283,7 +375,48 @@
             "data": {
               "type": "profile",
               "attributes": {
-                "email": "guy.lenoel@klaviyo.com"
+                "email": "blanche.canine@klaviyo-demo.com"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "type": "event",
+        "attributes": {
+          "time": "2026-08-22T11:00:00+10:00",
+          "value": 89.0,
+          "value_currency": "AUD",
+          "unique_id": "terraza-wf-blanche-fo-1001",
+          "properties": {
+            "Items": ["Unisex Classic Pullover Hoodie"],
+            "Collections": ["Apparel", "Unisex", "Hoodies & Sweatshirts", "Lounge"],
+            "Item Count": 1,
+            "Discount Codes": [],
+            "Total Discounts": 0.0,
+            "Customer Locale": "en-AU",
+            "Source Name": "web",
+            "OptedInToSmsOrderUpdates": false,
+            "$extra": {
+              "order_id": "WF-TERRAZA-1001",
+              "fulfillment_status": "fulfilled"
+            }
+          },
+          "metric": {
+            "data": {
+              "type": "metric",
+              "attributes": {
+                "name": "Fulfilled Order"
+              }
+            }
+          },
+          "profile": {
+            "data": {
+              "type": "profile",
+              "attributes": {
+                "email": "blanche.canine@klaviyo-demo.com"
               }
             }
           }
@@ -296,16 +429,17 @@
         "attributes": {
           "time": "2026-08-24T16:30:00+10:00",
           "value": 89.0,
+          "value_currency": "AUD",
+          "unique_id": "terraza-wf-blanche-vp-midaxi01",
           "properties": {
+            "Product Name": "Ling Belted Boat Neck Fit & Flare Midaxi Dress",
             "ProductID": "MIDAXI01",
-            "SKU": "MIDAXI01",
-            "ProductName": "Ling Belted Boat Neck Fit & Flare Midaxi Dress",
-            "Price": 89.0,
-            "Currency": "AUD",
-            "Categories": ["Apparel", "Women's Fashion", "Dresses"],
             "ImageURL": "https://raw.githubusercontent.com/tylerpilbo/klaviyo-artefacts/refs/heads/main/Midaxi_Dress.png",
             "URL": "https://demo.whitefox.terraza/products/ling-belted-midaxi-dress",
-            "Brand": "White Fox"
+            "Brand": "White Fox",
+            "Categories": ["Apparel", "Women's Fashion", "Dresses"],
+            "Price": 89.0,
+            "CompareAtPrice": 89.0
           },
           "metric": {
             "data": {
@@ -319,7 +453,7 @@
             "data": {
               "type": "profile",
               "attributes": {
-                "email": "guy.lenoel@klaviyo.com"
+                "email": "blanche.canine@klaviyo-demo.com"
               }
             }
           }

@@ -6,7 +6,7 @@ Source email: `AU_WELCOMENEWCUSTOMER_EDM1_SEP24` (Welcome New Customer EDM)
 
 This pack plans two deliverables for the Terraza demo:
 
-1. **One customer profile** for Guy (browsed + purchased on a Shopify-shaped storefront)
+1. **One customer profile** for **Blanche Canine** (browsed + purchased on a Shopify-shaped storefront)
 2. **One drag-and-drop (SYSTEM_DRAGGABLE) email template** rebuilt to White Fox branding from the welcome EDM
 
 ---
@@ -15,7 +15,7 @@ This pack plans two deliverables for the Terraza demo:
 
 | Demo moment | What this data unlocks |
 | --- | --- |
-| Profiles → Guy Le Noel | Show a real demo persona with Shopify identity + AU locale |
+| Profiles → Blanche Canine | Show a White Fox–flavoured demo persona with Shopify identity + AU locale |
 | Metrics timeline | Viewed Product → Added to Cart → Placed Order / Ordered Product |
 | Catalog / recommendations | Template product strip + browse/purchase affinity |
 | Content → Templates | Branded welcome template editable in the DnD editor |
@@ -61,22 +61,21 @@ Creative files live in `assets/` (mirrored from White Fox SFMC image CDN). Asset
 
 ---
 
-## 3. Customer profile — Guy
+## 3. Customer profile — Blanche Canine
 
-### Identity (recommended)
+### Identity
 
 | Field | Value |
 | --- | --- |
-| Email | `guy.lenoel@klaviyo.com` (primary) + optional alias `guylenoelapac@gmail.com` |
-| First / last | Guy / Le Noel |
+| Email | `blanche.canine@klaviyo-demo.com` |
+| First / last | Blanche / Canine |
 | Phone | leave blank unless SMS demo needed |
-| Location | Australia (Sydney / NSW) |
-| Title | omit or “Demo Profile — Terraza” |
-| Organization | Klaviyo |
-| External ID | `terraza-wf-guy-001` |
+| Location | Rosebery, NSW, Australia (White Fox HQ vibe) |
+| Organization | White Fox Demo |
+| External ID | `terraza-wf-blanche-001` |
 | Source | Shopify |
 
-Source email Evergage pixels already resolved to `guylenoelapac@gmail.com`, so either address is fine for continuity; prefer the Klaviyo work email for Terraza demos unless the account already has the Gmail profile.
+Name is a playful White Fox stand-in (blanche ≈ white, canine ≈ fox family) so demos read on-brand without using a personal inbox.
 
 ### Profile properties to set
 
@@ -99,7 +98,7 @@ Ordered chronologically for a believable Shopify customer journey (~7 days):
 | T-7d | `Active on Site` | Optional; strengthens “engaged” demos |
 | T-6d | `Viewed Product` × 2–3 | Browse lounge / dress / top SKUs |
 | T-5d | `Added to Cart` | One of the viewed items |
-| T-5d | `Started Checkout` | Optional |
+| T-5d | `Checkout Started` | Shopify metric name (not “Started Checkout”) |
 | T-4d | `Placed Order` | **At least one product**; value AUD |
 | T-4d | `Ordered Product` | One event per line item |
 | T-3d | `Fulfilled Order` | Optional for post-purchase flows |
@@ -118,26 +117,33 @@ Use catalogue IDs already available to APAC demos so recommendations and “boug
 
 If Terraza later gets a White Fox–shaped catalog feed, swap these IDs but keep the same event shapes.
 
-### Event shape (Shopify-compatible)
+### Event shape (Shopify sync conventions)
 
-Follow Klaviyo’s Shopify / custom ecommerce conventions:
+Metric names and top-level properties follow [Klaviyo’s Shopify data reference](https://help.klaviyo.com/hc/en-us/articles/115005080447):
 
-- `Placed Order`: `$value`, `$value_currency` (`AUD`), `OrderId`, `ItemNames`, `Items[]` with `ProductID`, `SKU`, `ProductName`, `Quantity`, `ItemPrice`, `ImageURL`, `ProductURL`, `Categories`
-- `Ordered Product`: one event per line; include `ProductID` / `ProductName` / `$value`
-- `Viewed Product`: `ProductID`, `ProductName`, `Price`, `ImageURL`, `URL`, `Categories`
+| Metric | Notes |
+| --- | --- |
+| `Active on Site` | `Browser`, `OS`, `Page` (onsite / gear icon in live Shopify setups) |
+| `Viewed Product` | `Product Name`, `ProductID`, `ImageURL`, `URL`, `Brand`, `Categories`, `Price` |
+| `Added to Cart` | `Product Name`, `ProductID`, `VariantID`, `Variant Name`, `Variant SKU`, `Quantity`, `$currency` |
+| `Checkout Started` | Shopify name (not “Started Checkout”); `Items`, `Item Count`, `Collections`, `Source Name` |
+| `Placed Order` | `Items`, `Item Count`, `Collections`, `Source Name: web`, `$extra.line_items` |
+| `Ordered Product` | `Name`, `Variant Name`, `SKU`, `ProductID`, `Quantity`, `Collections` |
+| `Fulfilled Order` | Same order-level shape as Placed Order |
 
-Payloads ready for `POST /api/events/` are in `customer-profile/events.json`.  
-Profile upsert for `POST /api/profile-import/` is in `customer-profile/profile.json`.
+**Source caveat:** Events created via the Events API / MCP are attributed to the **API** service. Native Shopify-icon metrics only come from the Shopify integration. Payloads still use Shopify property names so demo flows/segments work when pointed at these metrics.
+
+Payloads: `customer-profile/events.json` · Profile: `customer-profile/profile.json`
 
 ### How to load into Terraza
 
 1. Confirm Terraza private API key has `profiles:write` + `events:write`.
 2. `POST` `profile.json` to `/api/profile-import/` (revision header current).
 3. `POST` each object in `events.json` to `/api/events/` in chronological order.
-4. Verify in Profiles → Guy → Metrics / Activity.
-5. Optional: add Guy to a “Demo — White Fox” list for campaign sends.
+4. Verify in Profiles → Blanche Canine → Metrics / Activity.
+5. Optional: add Blanche to a “Demo — White Fox” list for campaign sends.
 
-Manual alternative: create the profile in-app, then use the Sample Data tool + hand-edit, or place a real order in a connected Shopify sandbox while logged in as Guy.
+Manual alternative for true Shopify-icon metrics: create the customer + order in the Shopify store connected to Terraza so Klaviyo syncs native Shopify events.
 
 ---
 
@@ -182,7 +188,7 @@ Plan: ship a **SYSTEM_DRAGGABLE definition** (`template/klaviyo-system-draggable
 - [ ] 600px desktop, stacks cleanly on mobile
 - [ ] Logo + hero render (images uploaded to Terraza media library)
 - [ ] Pink/black brand colors match tokens above
-- [ ] Prefill preview with Guy’s profile
+- [ ] Prefill preview with Blanche Canine’s profile
 - [ ] Links point to Terraza/Shopify demo URLs (not live SFMC click wrappers)
 - [ ] Footer includes unsubscribe + company address
 
@@ -198,12 +204,12 @@ Plan: ship a **SYSTEM_DRAGGABLE definition** (`template/klaviyo-system-draggable
 
 ## 5. Suggested implementation order
 
-1. **Profile first** — Guy + Viewed Product + Placed Order (unblocks most product demos).
+1. **Profile first** — Blanche Canine + Viewed Product + Placed Order (unblocks most product demos).
 2. **Upload assets** — logo, hero, loyalty, utilities, social.
 3. **Build template skeleton** — logo → hero → offer → footer.
 4. **Add CLUB personalization + product strip**.
-5. **Wire to a Welcome Flow** (trigger: Added to List / Placed Order / Shopify Started Checkout — depending on Terraza setup).
-6. **Send preview to Guy** and screenshot for sales enablement.
+5. **Wire to a Welcome Flow** (trigger: Added to List / Placed Order / Checkout Started — depending on Terraza setup).
+6. **Send preview to Blanche** and screenshot for sales enablement.
 
 ---
 
@@ -212,7 +218,7 @@ Plan: ship a **SYSTEM_DRAGGABLE definition** (`template/klaviyo-system-draggable
 - **Copyright / assets**: creatives are captured from a White Fox marketing email for internal demo recreation. Prefer re-hosting in Terraza and avoid customer-facing sends that imply official White Fox affiliation unless approved.
 - **Live codes**: replace `WELCBTRK32` with a Terraza demo coupon.
 - **Catalog mismatch**: APAC catalogue is multi-brand; hoodie/dress/top picks are “good enough” fashion stand-ins until a White Fox feed exists.
-- **Shopify vs API events**: if Terraza is Shopify-connected, placing a sandbox order as Guy may be cleaner than API seeding for integration metrics; API seeding still works for custom/`API` metrics demos.
+- **Shopify vs API events**: API/MCP seeding cannot attach the Shopify integration icon; place a sandbox Shopify order as Blanche for true Shopify-branded metrics. API seeding still works for demos when flows target the API metrics by name.
 - **Evergage strip**: source email personalizes via Salesforce Interaction Studio; Terraza should use native Klaviyo product blocks instead.
 
 ---
@@ -239,9 +245,11 @@ white-fox-terraza-demo/
 
 | Decision | Default in this pack |
 | --- | --- |
-| Primary email | `guy.lenoel@klaviyo.com` |
+| Primary email | `blanche.canine@klaviyo-demo.com` |
+| Name | Blanche Canine |
 | Purchase SKU | `HOODIE05` |
 | Currency | `AUD` |
+| Order source | `Source Name: web` |
 | Template editor | `SYSTEM_DRAGGABLE` |
 | Demo coupon copy | `WELCOME20` |
 | Product strip | Fixed catalog IDs (not Evergage) |
