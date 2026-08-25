@@ -1,0 +1,1182 @@
+{
+  "data": {
+    "type": "template",
+    "attributes": {
+      "name": "White Fox \u2014 Welcome New Customer (Terraza)",
+      "editor_type": "SYSTEM_DRAGGABLE",
+      "text": "Hey {{ first_name|default:'Babe' }}, welcome to the world of White Fox. You're a CLUB member. Use WELCOME20 for 20% off when you spend $60+.",
+      "definition": {
+        "body": {
+          "properties": {},
+          "styles": {
+            "background_color": "#FEF2F4",
+            "width": 600
+          },
+          "sections": [
+            {
+              "content_type": "section",
+              "type": "section",
+              "data": {
+                "properties": {},
+                "display_options": {},
+                "styles": {
+                  "background_color": "#000000"
+                }
+              },
+              "rows": [
+                {
+                  "data": {
+                    "styles": {
+                      "column_layout": "1-column-full-width"
+                    }
+                  },
+                  "columns": [
+                    {
+                      "data": {},
+                      "blocks": [
+                        {
+                          "content_type": "block",
+                          "type": "image",
+                          "data": {
+                            "properties": {
+                              "dynamic": false,
+                              "src": "https://image.mail.whitefoxboutique.com/lib/fe241173716405797c1c79/m/1/c1a88f02-bed6-43ba-942a-3972be6ef04e.png",
+                              "alt_text": "White Fox",
+                              "href": "https://demo.whitefox.terraza"
+                            },
+                            "styles": {
+                              "align": "center",
+                              "background_color": "#000000",
+                              "block_padding_bottom": 0,
+                              "block_padding_top": 0,
+                              "block_padding_left": 0,
+                              "block_padding_right": 0
+                            },
+                            "display_options": {}
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "content_type": "section",
+              "type": "section",
+              "data": {
+                "properties": {},
+                "display_options": {},
+                "styles": {
+                  "background_color": "#FFFFFF"
+                }
+              },
+              "rows": [
+                {
+                  "data": {
+                    "styles": {
+                      "column_layout": "1-column-full-width"
+                    }
+                  },
+                  "columns": [
+                    {
+                      "data": {},
+                      "blocks": [
+                        {
+                          "content_type": "block",
+                          "type": "text",
+                          "data": {
+                            "content": "<p style=\"text-align:center;font-family:Montserrat,Arial,sans-serif;font-size:12px;letter-spacing:2px;font-weight:700;color:#000000;margin:0;\"><a href='https://demo.whitefox.terraza/collections/new' style='color:#000000;text-decoration:none;'>NEW</a> &nbsp;\u00b7&nbsp; <a href='https://demo.whitefox.terraza/collections/winter' style='color:#000000;text-decoration:none;'>WINTER</a> &nbsp;\u00b7&nbsp; <a href='https://demo.whitefox.terraza/collections/lounge' style='color:#000000;text-decoration:none;'>LOUNGE</a> &nbsp;\u00b7&nbsp; <a href='https://demo.whitefox.terraza/collections/dresses' style='color:#000000;text-decoration:none;'>DRESSES</a> &nbsp;\u00b7&nbsp; <a href='https://demo.whitefox.terraza/collections/tops' style='color:#000000;text-decoration:none;'>TOPS</a> &nbsp;\u00b7&nbsp; <a href='https://demo.whitefox.terraza/collections/pants' style='color:#000000;text-decoration:none;'>PANTS</a></p>",
+                            "styles": {
+                              "background_color": "#FFFFFF",
+                              "block_padding_bottom": 14,
+                              "block_padding_top": 14,
+                              "block_padding_left": 14,
+                              "block_padding_right": 14
+                            },
+                            "display_options": {}
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "content_type": "section",
+              "type": "section",
+              "data": {
+                "properties": {},
+                "display_options": {},
+                "styles": {
+                  "background_color": "#FFFFFF"
+                }
+              },
+              "rows": [
+                {
+                  "data": {
+                    "styles": {
+                      "column_layout": "1-column-full-width"
+                    }
+                  },
+                  "columns": [
+                    {
+                      "data": {},
+                      "blocks": [
+                        {
+                          "content_type": "block",
+                          "type": "image",
+                          "data": {
+                            "properties": {
+                              "dynamic": false,
+                              "src": "https://image.mail.whitefoxboutique.com/lib/fe241173716405797c1c79/m/1/b9952552-8e2d-41ab-861e-a450380a7238.png",
+                              "alt_text": "Free Express AU Shipping For Orders Over $99AUD"
+                            },
+                            "styles": {
+                              "align": "center",
+                              "background_color": "#FFFFFF",
+                              "block_padding_bottom": 0,
+                              "block_padding_top": 0,
+                              "block_padding_left": 0,
+                              "block_padding_right": 0
+                            },
+                            "display_options": {}
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "content_type": "section",
+              "type": "section",
+              "data": {
+                "properties": {},
+                "display_options": {},
+                "styles": {
+                  "background_color": "#FEF2F4"
+                }
+              },
+              "rows": [
+                {
+                  "data": {
+                    "styles": {
+                      "column_layout": "1-column-full-width"
+                    }
+                  },
+                  "columns": [
+                    {
+                      "data": {},
+                      "blocks": [
+                        {
+                          "content_type": "block",
+                          "type": "spacer",
+                          "data": {
+                            "styles": {
+                              "background_color": "#FEF2F4",
+                              "height": 12
+                            },
+                            "display_options": {}
+                          }
+                        },
+                        {
+                          "content_type": "block",
+                          "type": "text",
+                          "data": {
+                            "content": "<p style=\"text-align:center;font-family:Montserrat,Arial,sans-serif;font-size:18px;font-weight:700;color:#000000;margin:0;\">{{ first_name|default:'Babe'|title }}, You're a <span style=\"color:#F69CC2;\">CLUB</span> member</p>",
+                            "styles": {
+                              "background_color": "#FEF2F4",
+                              "block_padding_bottom": 8,
+                              "block_padding_top": 8,
+                              "block_padding_left": 8,
+                              "block_padding_right": 8
+                            },
+                            "display_options": {}
+                          }
+                        },
+                        {
+                          "content_type": "block",
+                          "type": "button",
+                          "data": {
+                            "content": "SHOP NOW",
+                            "properties": {
+                              "href": "https://demo.whitefox.terraza/collections/all"
+                            },
+                            "styles": {
+                              "background_color": "#FEF2F4",
+                              "block_padding_bottom": 20,
+                              "block_padding_top": 8,
+                              "block_padding_left": 16,
+                              "block_padding_right": 16,
+                              "button_style": {
+                                "background_color": "#000000",
+                                "border_radius": 0,
+                                "color": "#FFFFFF",
+                                "font_family": "Montserrat, Arial, sans-serif",
+                                "font_size": 14,
+                                "font_weight": "bold",
+                                "letter_spacing": 1,
+                                "padding_bottom": 12,
+                                "padding_left": 28,
+                                "padding_right": 28,
+                                "padding_top": 12,
+                                "text_align": "center",
+                                "text_decoration": "none"
+                              }
+                            },
+                            "display_options": {}
+                          }
+                        },
+                        {
+                          "content_type": "block",
+                          "type": "spacer",
+                          "data": {
+                            "styles": {
+                              "background_color": "#FEF2F4",
+                              "height": 8
+                            },
+                            "display_options": {}
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "content_type": "section",
+              "type": "section",
+              "data": {
+                "properties": {},
+                "display_options": {},
+                "styles": {
+                  "background_color": "#FFFFFF"
+                }
+              },
+              "rows": [
+                {
+                  "data": {
+                    "styles": {
+                      "column_layout": "1-column-full-width"
+                    }
+                  },
+                  "columns": [
+                    {
+                      "data": {},
+                      "blocks": [
+                        {
+                          "content_type": "block",
+                          "type": "image",
+                          "data": {
+                            "properties": {
+                              "dynamic": false,
+                              "src": "https://image.mail.whitefoxboutique.com/lib/fe241173716405797c1c79/m/1/abddccfd-cbe2-47b1-86da-bf05bfe2c0fa.jpg",
+                              "alt_text": "Welcome to the world of White Fox",
+                              "href": "https://demo.whitefox.terraza"
+                            },
+                            "styles": {
+                              "align": "center",
+                              "background_color": "#FFFFFF",
+                              "block_padding_bottom": 0,
+                              "block_padding_top": 0,
+                              "block_padding_left": 0,
+                              "block_padding_right": 0
+                            },
+                            "display_options": {}
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "content_type": "section",
+              "type": "section",
+              "data": {
+                "properties": {},
+                "display_options": {},
+                "styles": {
+                  "background_color": "#FFFFFF"
+                }
+              },
+              "rows": [
+                {
+                  "data": {
+                    "styles": {
+                      "column_layout": "1-column-full-width"
+                    }
+                  },
+                  "columns": [
+                    {
+                      "data": {},
+                      "blocks": [
+                        {
+                          "content_type": "block",
+                          "type": "image",
+                          "data": {
+                            "properties": {
+                              "dynamic": false,
+                              "src": "https://image.mail.whitefoxboutique.com/lib/fe241173716405797c1c79/m/1/6750c214-f717-4b37-b101-a45bf437ac12.jpg",
+                              "alt_text": "20 percent off"
+                            },
+                            "styles": {
+                              "align": "center",
+                              "background_color": "#FFFFFF",
+                              "block_padding_bottom": 0,
+                              "block_padding_top": 0,
+                              "block_padding_left": 0,
+                              "block_padding_right": 0
+                            },
+                            "display_options": {}
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "data": {
+                    "styles": {
+                      "column_layout": "1-column-full-width"
+                    }
+                  },
+                  "columns": [
+                    {
+                      "data": {},
+                      "blocks": [
+                        {
+                          "content_type": "block",
+                          "type": "text",
+                          "data": {
+                            "content": "<p style=\"text-align:center;font-family:'Courier New',Courier,monospace;font-size:22px;font-weight:700;letter-spacing:3px;color:#000000;margin:8px 0 0 0;\">WELCOME20</p><p style=\"text-align:center;font-family:Montserrat,Arial,sans-serif;font-size:12px;color:#959595;margin:8px 0 0 0;\">Enter at checkout \u00b7 spend $60+ \u00b7 demo code for Terraza</p>",
+                            "styles": {
+                              "background_color": "#FFFFFF",
+                              "block_padding_bottom": 12,
+                              "block_padding_top": 12,
+                              "block_padding_left": 12,
+                              "block_padding_right": 12
+                            },
+                            "display_options": {}
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "data": {
+                    "styles": {
+                      "column_layout": "1-column-full-width"
+                    }
+                  },
+                  "columns": [
+                    {
+                      "data": {},
+                      "blocks": [
+                        {
+                          "content_type": "block",
+                          "type": "image",
+                          "data": {
+                            "properties": {
+                              "dynamic": false,
+                              "src": "https://image.mail.whitefoxboutique.com/lib/fe241173716405797c1c79/m/1/93802d19-cbec-41ee-869b-8992b4f25457.jpg",
+                              "alt_text": "Promo code strip"
+                            },
+                            "styles": {
+                              "align": "center",
+                              "background_color": "#FFFFFF",
+                              "block_padding_bottom": 0,
+                              "block_padding_top": 0,
+                              "block_padding_left": 0,
+                              "block_padding_right": 0
+                            },
+                            "display_options": {}
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "content_type": "section",
+              "type": "section",
+              "data": {
+                "properties": {},
+                "display_options": {},
+                "styles": {
+                  "background_color": "#FEF2F4"
+                }
+              },
+              "rows": [
+                {
+                  "data": {
+                    "styles": {
+                      "column_layout": "1-column-full-width"
+                    }
+                  },
+                  "columns": [
+                    {
+                      "data": {},
+                      "blocks": [
+                        {
+                          "content_type": "block",
+                          "type": "text",
+                          "data": {
+                            "content": "<p style='text-align:center;font-family:Montserrat,Arial,sans-serif;font-size:14px;letter-spacing:3px;font-weight:700;color:#000;margin:0;'>PICKS FOR YOU</p>",
+                            "styles": {
+                              "background_color": "#FEF2F4",
+                              "block_padding_bottom": 16,
+                              "block_padding_top": 16,
+                              "block_padding_left": 16,
+                              "block_padding_right": 16
+                            },
+                            "display_options": {}
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "data": {
+                    "styles": {
+                      "column_layout": "3-columns-equal-width",
+                      "background_color": "#FEF2F4"
+                    }
+                  },
+                  "columns": [
+                    {
+                      "data": {},
+                      "blocks": [
+                        {
+                          "content_type": "block",
+                          "type": "image",
+                          "data": {
+                            "properties": {
+                              "dynamic": false,
+                              "src": "https://raw.githubusercontent.com/tylerpilbo/klaviyo-artefacts/refs/heads/main/Hooded_Sweatshirt.png",
+                              "alt_text": "Unisex Classic Pullover Hoodie",
+                              "href": "https://demo.whitefox.terraza/products/hoodie05"
+                            },
+                            "styles": {
+                              "align": "center",
+                              "background_color": "#FEF2F4",
+                              "block_padding_bottom": 0,
+                              "block_padding_top": 0,
+                              "block_padding_left": 0,
+                              "block_padding_right": 0
+                            },
+                            "display_options": {}
+                          }
+                        },
+                        {
+                          "content_type": "block",
+                          "type": "text",
+                          "data": {
+                            "content": "<p style='text-align:center;font-family:Montserrat,Arial,sans-serif;font-size:11px;color:#000;margin:8px 0 0 0;letter-spacing:1px;'>UNISEX CLASSIC PULLOVER HOODIE</p>",
+                            "styles": {
+                              "background_color": "#FEF2F4",
+                              "block_padding_bottom": 8,
+                              "block_padding_top": 8,
+                              "block_padding_left": 8,
+                              "block_padding_right": 8
+                            },
+                            "display_options": {}
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "data": {},
+                      "blocks": [
+                        {
+                          "content_type": "block",
+                          "type": "image",
+                          "data": {
+                            "properties": {
+                              "dynamic": false,
+                              "src": "https://raw.githubusercontent.com/tylerpilbo/klaviyo-artefacts/refs/heads/main/linen_dress.png",
+                              "alt_text": "Floral Print Linen Sundress",
+                              "href": "https://demo.whitefox.terraza/products/dress01"
+                            },
+                            "styles": {
+                              "align": "center",
+                              "background_color": "#FEF2F4",
+                              "block_padding_bottom": 0,
+                              "block_padding_top": 0,
+                              "block_padding_left": 0,
+                              "block_padding_right": 0
+                            },
+                            "display_options": {}
+                          }
+                        },
+                        {
+                          "content_type": "block",
+                          "type": "text",
+                          "data": {
+                            "content": "<p style='text-align:center;font-family:Montserrat,Arial,sans-serif;font-size:11px;color:#000;margin:8px 0 0 0;letter-spacing:1px;'>FLORAL PRINT LINEN SUNDRESS</p>",
+                            "styles": {
+                              "background_color": "#FEF2F4",
+                              "block_padding_bottom": 8,
+                              "block_padding_top": 8,
+                              "block_padding_left": 8,
+                              "block_padding_right": 8
+                            },
+                            "display_options": {}
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "data": {},
+                      "blocks": [
+                        {
+                          "content_type": "block",
+                          "type": "image",
+                          "data": {
+                            "properties": {
+                              "dynamic": false,
+                              "src": "https://raw.githubusercontent.com/tylerpilbo/klaviyo-artefacts/refs/heads/main/Knit_Top.png",
+                              "alt_text": "Vinh Knit Fitted Vest Top",
+                              "href": "https://demo.whitefox.terraza/products/knittop01"
+                            },
+                            "styles": {
+                              "align": "center",
+                              "background_color": "#FEF2F4",
+                              "block_padding_bottom": 0,
+                              "block_padding_top": 0,
+                              "block_padding_left": 0,
+                              "block_padding_right": 0
+                            },
+                            "display_options": {}
+                          }
+                        },
+                        {
+                          "content_type": "block",
+                          "type": "text",
+                          "data": {
+                            "content": "<p style='text-align:center;font-family:Montserrat,Arial,sans-serif;font-size:11px;color:#000;margin:8px 0 0 0;letter-spacing:1px;'>VINH KNIT FITTED VEST TOP</p>",
+                            "styles": {
+                              "background_color": "#FEF2F4",
+                              "block_padding_bottom": 8,
+                              "block_padding_top": 8,
+                              "block_padding_left": 8,
+                              "block_padding_right": 8
+                            },
+                            "display_options": {}
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "data": {
+                    "styles": {
+                      "column_layout": "3-columns-equal-width",
+                      "background_color": "#FEF2F4"
+                    }
+                  },
+                  "columns": [
+                    {
+                      "data": {},
+                      "blocks": [
+                        {
+                          "content_type": "block",
+                          "type": "image",
+                          "data": {
+                            "properties": {
+                              "dynamic": false,
+                              "src": "https://raw.githubusercontent.com/tylerpilbo/klaviyo-artefacts/refs/heads/main/Midaxi_Dress.png",
+                              "alt_text": "Ling Midaxi Dress",
+                              "href": "https://demo.whitefox.terraza/products/midaxi01"
+                            },
+                            "styles": {
+                              "align": "center",
+                              "background_color": "#FEF2F4",
+                              "block_padding_bottom": 0,
+                              "block_padding_top": 0,
+                              "block_padding_left": 0,
+                              "block_padding_right": 0
+                            },
+                            "display_options": {}
+                          }
+                        },
+                        {
+                          "content_type": "block",
+                          "type": "text",
+                          "data": {
+                            "content": "<p style='text-align:center;font-family:Montserrat,Arial,sans-serif;font-size:11px;color:#000;margin:8px 0 0 0;letter-spacing:1px;'>LING MIDAXI DRESS</p>",
+                            "styles": {
+                              "background_color": "#FEF2F4",
+                              "block_padding_bottom": 8,
+                              "block_padding_top": 8,
+                              "block_padding_left": 8,
+                              "block_padding_right": 8
+                            },
+                            "display_options": {}
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "data": {},
+                      "blocks": [
+                        {
+                          "content_type": "block",
+                          "type": "image",
+                          "data": {
+                            "properties": {
+                              "dynamic": false,
+                              "src": "https://raw.githubusercontent.com/tylerpilbo/klaviyo-artefacts/refs/heads/main/skinny_jeans.jpeg",
+                              "alt_text": "High-Waisted Skinny Jeans",
+                              "href": "https://demo.whitefox.terraza/products/jeans003"
+                            },
+                            "styles": {
+                              "align": "center",
+                              "background_color": "#FEF2F4",
+                              "block_padding_bottom": 0,
+                              "block_padding_top": 0,
+                              "block_padding_left": 0,
+                              "block_padding_right": 0
+                            },
+                            "display_options": {}
+                          }
+                        },
+                        {
+                          "content_type": "block",
+                          "type": "text",
+                          "data": {
+                            "content": "<p style='text-align:center;font-family:Montserrat,Arial,sans-serif;font-size:11px;color:#000;margin:8px 0 0 0;letter-spacing:1px;'>HIGH-WAISTED SKINNY JEANS</p>",
+                            "styles": {
+                              "background_color": "#FEF2F4",
+                              "block_padding_bottom": 8,
+                              "block_padding_top": 8,
+                              "block_padding_left": 8,
+                              "block_padding_right": 8
+                            },
+                            "display_options": {}
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "data": {},
+                      "blocks": [
+                        {
+                          "content_type": "block",
+                          "type": "image",
+                          "data": {
+                            "properties": {
+                              "dynamic": false,
+                              "src": "https://raw.githubusercontent.com/tylerpilbo/klaviyo-artefacts/refs/heads/main/mens_classic_tee.png",
+                              "alt_text": "Classic Cotton Tee",
+                              "href": "https://demo.whitefox.terraza/products/tshirt001"
+                            },
+                            "styles": {
+                              "align": "center",
+                              "background_color": "#FEF2F4",
+                              "block_padding_bottom": 0,
+                              "block_padding_top": 0,
+                              "block_padding_left": 0,
+                              "block_padding_right": 0
+                            },
+                            "display_options": {}
+                          }
+                        },
+                        {
+                          "content_type": "block",
+                          "type": "text",
+                          "data": {
+                            "content": "<p style='text-align:center;font-family:Montserrat,Arial,sans-serif;font-size:11px;color:#000;margin:8px 0 0 0;letter-spacing:1px;'>CLASSIC COTTON TEE</p>",
+                            "styles": {
+                              "background_color": "#FEF2F4",
+                              "block_padding_bottom": 8,
+                              "block_padding_top": 8,
+                              "block_padding_left": 8,
+                              "block_padding_right": 8
+                            },
+                            "display_options": {}
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "content_type": "section",
+              "type": "section",
+              "data": {
+                "properties": {},
+                "display_options": {},
+                "styles": {
+                  "background_color": "#000000"
+                }
+              },
+              "rows": [
+                {
+                  "data": {
+                    "styles": {
+                      "column_layout": "1-column-full-width"
+                    }
+                  },
+                  "columns": [
+                    {
+                      "data": {},
+                      "blocks": [
+                        {
+                          "content_type": "block",
+                          "type": "image",
+                          "data": {
+                            "properties": {
+                              "dynamic": false,
+                              "src": "https://image.mail.whitefoxboutique.com/lib/fe241173716405797c1c79/m/1/97a91314-ce54-488e-950e-ad67be7c461a.png",
+                              "alt_text": "Login to Earn Points",
+                              "href": "https://demo.whitefox.terraza/pages/loyalty"
+                            },
+                            "styles": {
+                              "align": "center",
+                              "background_color": "#FFFFFF",
+                              "block_padding_bottom": 0,
+                              "block_padding_top": 0,
+                              "block_padding_left": 0,
+                              "block_padding_right": 0
+                            },
+                            "display_options": {}
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "content_type": "section",
+              "type": "section",
+              "data": {
+                "properties": {},
+                "display_options": {},
+                "styles": {
+                  "background_color": "#FFFFFF"
+                }
+              },
+              "rows": [
+                {
+                  "data": {
+                    "styles": {
+                      "column_layout": "3-columns-equal-width",
+                      "background_color": "#FFFFFF"
+                    }
+                  },
+                  "columns": [
+                    {
+                      "data": {},
+                      "blocks": [
+                        {
+                          "content_type": "block",
+                          "type": "image",
+                          "data": {
+                            "properties": {
+                              "dynamic": false,
+                              "src": "https://image.mail.whitefoxboutique.com/lib/fe241173716405797c1c79/m/1/4295d9a0-a8ad-4057-b42f-1c4315f37981.png",
+                              "alt_text": "Download App",
+                              "href": "https://demo.whitefox.terraza/pages/app"
+                            },
+                            "styles": {
+                              "align": "center",
+                              "background_color": "#FFFFFF",
+                              "block_padding_bottom": 0,
+                              "block_padding_top": 0,
+                              "block_padding_left": 0,
+                              "block_padding_right": 0
+                            },
+                            "display_options": {}
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "data": {},
+                      "blocks": [
+                        {
+                          "content_type": "block",
+                          "type": "image",
+                          "data": {
+                            "properties": {
+                              "dynamic": false,
+                              "src": "https://image.mail.whitefoxboutique.com/lib/fe241173716405797c1c79/m/1/5e29e156-2cdd-4c0c-8ab3-ffdf97e42ed5.png",
+                              "alt_text": "Refer Your Bestie",
+                              "href": "https://demo.whitefox.terraza/pages/refer"
+                            },
+                            "styles": {
+                              "align": "center",
+                              "background_color": "#FFFFFF",
+                              "block_padding_bottom": 0,
+                              "block_padding_top": 0,
+                              "block_padding_left": 0,
+                              "block_padding_right": 0
+                            },
+                            "display_options": {}
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "data": {},
+                      "blocks": [
+                        {
+                          "content_type": "block",
+                          "type": "image",
+                          "data": {
+                            "properties": {
+                              "dynamic": false,
+                              "src": "https://image.mail.whitefoxboutique.com/lib/fe241173716405797c1c79/m/1/d6de3189-5c85-4f3d-afe9-70b330466f8b.png",
+                              "alt_text": "Contact Us",
+                              "href": "https://demo.whitefox.terraza/pages/contact"
+                            },
+                            "styles": {
+                              "align": "center",
+                              "background_color": "#FFFFFF",
+                              "block_padding_bottom": 0,
+                              "block_padding_top": 0,
+                              "block_padding_left": 0,
+                              "block_padding_right": 0
+                            },
+                            "display_options": {}
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "content_type": "section",
+              "type": "section",
+              "data": {
+                "properties": {},
+                "display_options": {},
+                "styles": {
+                  "background_color": "#FFFFFF"
+                }
+              },
+              "rows": [
+                {
+                  "data": {
+                    "styles": {
+                      "column_layout": "3-columns-equal-width",
+                      "background_color": "#FFFFFF"
+                    }
+                  },
+                  "columns": [
+                    {
+                      "data": {},
+                      "blocks": [
+                        {
+                          "content_type": "block",
+                          "type": "image",
+                          "data": {
+                            "properties": {
+                              "dynamic": false,
+                              "src": "https://image.mail.whitefoxboutique.com/lib/fe241173716405797c1c79/m/1/90fc5021-7dd9-4ce6-9b33-9dce96faaa4d.png",
+                              "alt_text": "PayPal"
+                            },
+                            "styles": {
+                              "align": "center",
+                              "background_color": "#FFFFFF",
+                              "block_padding_bottom": 0,
+                              "block_padding_top": 0,
+                              "block_padding_left": 0,
+                              "block_padding_right": 0
+                            },
+                            "display_options": {}
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "data": {},
+                      "blocks": [
+                        {
+                          "content_type": "block",
+                          "type": "image",
+                          "data": {
+                            "properties": {
+                              "dynamic": false,
+                              "src": "https://image.mail.whitefoxboutique.com/lib/fe241173716405797c1c79/m/1/ec18684a-b155-43e1-9bcc-fbec033d6b01.png",
+                              "alt_text": "Afterpay"
+                            },
+                            "styles": {
+                              "align": "center",
+                              "background_color": "#FFFFFF",
+                              "block_padding_bottom": 0,
+                              "block_padding_top": 0,
+                              "block_padding_left": 0,
+                              "block_padding_right": 0
+                            },
+                            "display_options": {}
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "data": {},
+                      "blocks": [
+                        {
+                          "content_type": "block",
+                          "type": "image",
+                          "data": {
+                            "properties": {
+                              "dynamic": false,
+                              "src": "https://image.mail.whitefoxboutique.com/lib/fe241173716405797c1c79/m/1/56e3a281-ceaa-421d-97f2-f80500580a39.png",
+                              "alt_text": "Zip Pay"
+                            },
+                            "styles": {
+                              "align": "center",
+                              "background_color": "#FFFFFF",
+                              "block_padding_bottom": 0,
+                              "block_padding_top": 0,
+                              "block_padding_left": 0,
+                              "block_padding_right": 0
+                            },
+                            "display_options": {}
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "content_type": "section",
+              "type": "section",
+              "data": {
+                "properties": {},
+                "display_options": {},
+                "styles": {
+                  "background_color": "#FFFFFF"
+                }
+              },
+              "rows": [
+                {
+                  "data": {
+                    "styles": {
+                      "column_layout": "4-columns-equal-width",
+                      "background_color": "#FFFFFF"
+                    }
+                  },
+                  "columns": [
+                    {
+                      "data": {},
+                      "blocks": [
+                        {
+                          "content_type": "block",
+                          "type": "image",
+                          "data": {
+                            "properties": {
+                              "dynamic": false,
+                              "src": "https://image.mail.whitefoxboutique.com/lib/fe241173716405797c1c79/m/1/4ed4155a-b275-420a-93ee-4148e5245894.png",
+                              "alt_text": "Instagram",
+                              "href": "https://www.instagram.com/whitefoxboutique/"
+                            },
+                            "styles": {
+                              "align": "center",
+                              "background_color": "#FFFFFF",
+                              "block_padding_bottom": 0,
+                              "block_padding_top": 0,
+                              "block_padding_left": 0,
+                              "block_padding_right": 0
+                            },
+                            "display_options": {}
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "data": {},
+                      "blocks": [
+                        {
+                          "content_type": "block",
+                          "type": "image",
+                          "data": {
+                            "properties": {
+                              "dynamic": false,
+                              "src": "https://image.mail.whitefoxboutique.com/lib/fe241173716405797c1c79/m/1/76450171-fe77-4520-8f6b-b31dbef0d79f.png",
+                              "alt_text": "TikTok",
+                              "href": "https://www.tiktok.com/@whitefoxboutique"
+                            },
+                            "styles": {
+                              "align": "center",
+                              "background_color": "#FFFFFF",
+                              "block_padding_bottom": 0,
+                              "block_padding_top": 0,
+                              "block_padding_left": 0,
+                              "block_padding_right": 0
+                            },
+                            "display_options": {}
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "data": {},
+                      "blocks": [
+                        {
+                          "content_type": "block",
+                          "type": "image",
+                          "data": {
+                            "properties": {
+                              "dynamic": false,
+                              "src": "https://image.mail.whitefoxboutique.com/lib/fe241173716405797c1c79/m/1/d00255d2-1d27-44c6-830b-012d144f2cdd.png",
+                              "alt_text": "Facebook",
+                              "href": "https://www.facebook.com/whitefoxboutique/"
+                            },
+                            "styles": {
+                              "align": "center",
+                              "background_color": "#FFFFFF",
+                              "block_padding_bottom": 0,
+                              "block_padding_top": 0,
+                              "block_padding_left": 0,
+                              "block_padding_right": 0
+                            },
+                            "display_options": {}
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "data": {},
+                      "blocks": [
+                        {
+                          "content_type": "block",
+                          "type": "image",
+                          "data": {
+                            "properties": {
+                              "dynamic": false,
+                              "src": "https://image.mail.whitefoxboutique.com/lib/fe241173716405797c1c79/m/1/67081d11-2a90-45b4-b10a-1d9290339a16.png",
+                              "alt_text": "Pinterest",
+                              "href": "https://www.pinterest.com/whitefoxboutique/"
+                            },
+                            "styles": {
+                              "align": "center",
+                              "background_color": "#FFFFFF",
+                              "block_padding_bottom": 0,
+                              "block_padding_top": 0,
+                              "block_padding_left": 0,
+                              "block_padding_right": 0
+                            },
+                            "display_options": {}
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "content_type": "section",
+              "type": "section",
+              "data": {
+                "properties": {},
+                "display_options": {},
+                "styles": {
+                  "background_color": "#FFFFFF"
+                }
+              },
+              "rows": [
+                {
+                  "data": {
+                    "styles": {
+                      "column_layout": "1-column-full-width"
+                    }
+                  },
+                  "columns": [
+                    {
+                      "data": {},
+                      "blocks": [
+                        {
+                          "content_type": "block",
+                          "type": "text",
+                          "data": {
+                            "content": "<p style=\"text-align:center;font-family:Arial,sans-serif;font-size:11px;color:#959595;line-height:1.6;\">No longer want to receive these emails? {% unsubscribe %}<br/>View our privacy policy {% manage_preferences %}.<br/>White Fox Boutique (Demo) \u00b7 Terraza APAC \u00b7 Sydney, NSW<br/>*Enter your unique code at checkout to receive 20% off when you spend $60 or more. Demo offer for internal Terraza use only.</p>",
+                            "styles": {
+                              "background_color": "#FFFFFF",
+                              "block_padding_bottom": 24,
+                              "block_padding_top": 24,
+                              "block_padding_left": 24,
+                              "block_padding_right": 24
+                            },
+                            "display_options": {}
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "styles": [
+          {
+            "style_type": "base-styles",
+            "properties": {},
+            "styles": {
+              "background_color": "#FEF2F4",
+              "width": 600
+            }
+          },
+          {
+            "style_type": "text-styles",
+            "styles": {
+              "font_family": "Montserrat, Arial, sans-serif",
+              "font_size": 14,
+              "color": "#000000"
+            }
+          },
+          {
+            "style_type": "link-styles",
+            "styles": {
+              "color": "#000000"
+            }
+          },
+          {
+            "style_type": "heading-1-styles",
+            "styles": {}
+          },
+          {
+            "style_type": "heading-2-styles",
+            "styles": {}
+          },
+          {
+            "style_type": "heading-3-styles",
+            "styles": {}
+          },
+          {
+            "style_type": "heading-4-styles",
+            "styles": {}
+          },
+          {
+            "style_type": "mobile-styles",
+            "properties": {},
+            "styles": {}
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "data": {
+    "type": "profile",
+    "attributes": {
+      "email": "blanche.canine@klaviyo-demo.com",
+      "external_id": "terraza-wf-blanche-001",
+      "first_name": "Blanche",
+      "last_name": "Canine",
+      "organization": "White Fox Demo",
+      "locale": "en-AU",
+      "location": {
+        "address1": "61 Dunning Avenue",
+        "city": "Rosebery",
+        "region": "New South Wales",
+        "country": "Australia",
+        "zip": "2018",
+        "timezone": "Australia/Sydney"
+      },
+      "properties": {
+        "demo_account": "Terraza",
+        "demo_brand": "White Fox",
+        "loyalty_tier": "CLUB",
+        "preferred_categories": ["Lounge", "Dresses", "Tops"],
+        "Shopify Tags": ["demo", "white-fox", "club-member", "blanche-canine"],
+        "Accepts Marketing": true,
+        "$source": "Shopify"
+      }
+    }
+  }
+}
